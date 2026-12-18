@@ -3,7 +3,7 @@
 
 package:
   name: r-sctransform
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f07fdf1875eea9b89a2d7bedc4bd542bf7da836b1defc1aaf687018053377a50
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
